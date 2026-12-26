@@ -3,64 +3,153 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Elizabeth Canta — Portfolio</title>
+  <title>Elizabeth Canta Ortega, computer science student</title>
+  <meta name="description" content="Elizabeth Canta Ortega, computer science co-op student at McMaster University. Projects, background and contact." />
+  <meta name="theme-color" content="#271a35" />
+  <link rel="preload" href="fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/styles.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <script defer src="js/app.js"></script>
 </head>
 <body>
-<div class="shell">
-  <div class="frame">
-    <header class="topbar">
-      <div class="brand">ELIZABETH CANTA ORTEGA</div>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
-      <div class="controls">
-        <button id="langToggle" class="lang-btn" aria-label="Toggle language">
-          <span id="langBtn">EN</span>
-        </button>
-      </div>
-    </header>
+  <header class="site-header">
+    <a class="site-name" href="#top">Elizabeth Canta</a>
+    <nav class="site-nav" aria-label="Main" data-i18n-label="nav_label">
+      <a href="#projects" data-i18n="nav_projects">Projects</a>
+      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+      <button class="lang-button" type="button" lang="es">Español</button>
+    </nav>
+  </header>
 
-    <main class="main">
-      <section class="hero">
-        <h1 class="hi" data-i18n="home_title">Hello.</h1>
-        <h2 class="subhi" data-i18n="home_intro">I am Elizabeth.</h2>
+  <main id="main">
+    <section class="hero" id="top">
+      <h1>
+        <span class="hello" data-i18n="hello">Hello.</span>
+        <span class="name" data-i18n="name">I am Elizabeth.</span>
+      </h1>
+      <p class="intro" data-i18n="intro">I'm a second-year computer science student at McMaster, looking for a software co-op for summer 2027.</p>
 
-        <p class="subtitle" data-i18n="home_blurb">
-          I’m a Computer Science student building projects in...
-        </p>
-
-        <div class="socials" aria-label="Social links">
-          <a class="social-circle" href="https://github.com/elizabethcanta" target="_blank" rel="noreferrer">
-            <i class="fa-brands fa-github"></i>
-          </a>
-
-          <a class="social-circle" href="https://www.linkedin.com/in/elizabeth-canta-ortega" target="_blank" rel="noreferrer">
-            <i class="fa-brands fa-linkedin"></i>
-          </a>
-
-          <a class="social-circle" href="mailto:ecanta290@gmail.com">
-            <i class="fa-solid fa-envelope"></i>
-          </a>
-        </div>
-
-        <p id="emailCopyStatus" class="copy-status" role="status" aria-live="polite"></p>
-
-      </section>
-
-      <aside class="navpanel">
-        <div class="nav-title" data-i18n="nav_label">Navigation</div>
-
-        <a class="navlink" href="index.html" data-i18n="nav_home">Home</a>
-        <a class="navlink" href="about.html" data-i18n="nav_about">About me</a>
-        <a class="navlink" href="projects.html" data-i18n="nav_projects">Projects</a>
-        <a class="resume-btn" href="resume/english_resume.pdf" download data-i18n="nav_resume">
-          Resume (PDF)
+      <!-- Icons: Font Awesome Free 6.7.2, fontawesome.com/license/free (CC BY 4.0) -->
+      <div class="socials">
+        <a class="social" href="https://github.com/elizabethcanta" aria-label="GitHub">
+          <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg>
         </a>
+        <a class="social" href="https://www.linkedin.com/in/elizabeth-canta-ortega" aria-label="LinkedIn">
+          <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg>
+        </a>
+        <button class="social" type="button" data-copy-email="heroStatus" data-i18n-label="copy_email" aria-label="Copy email address">
+          <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg>
+        </button>
+        <a class="resume-button" href="resume/resume_en.pdf" download="Elizabeth_Canta_Resume.pdf" data-resume data-i18n="resume">Download resume</a>
+        <p class="copy-status" id="heroStatus" role="status"></p>
+      </div>
+    </section>
 
-      </aside>
-    </main>
-  </div>
-</div>
+    <section class="section" id="projects">
+      <h2 data-i18n="projects_title">Projects</h2>
+
+      <div class="section-body">
+        <article class="project">
+          <h3 data-i18n="movie_title">Movie Recommendation System</h3>
+          <p data-i18n="movie_what">A command-line Java program that recommends movies based on what people with similar taste rated highly. It uses 415 ratings from 21 users. I made it with two classmates for a software development course in November and December 2026.</p>
+          <p data-i18n="movie_mine">I built the menu and the start-up code. I also added the count next to each recommendation that shows how many similar users rated the movie 4 or 5, and fixed a bug where a rating changed in the app even when saving it failed.</p>
+          <p data-i18n="movie_team">I looked after the team's GitHub repository too: I reviewed and merged pull requests, and wrote the README and testing log. My teammates wrote the recommendation engine and the code that reads the data files.</p>
+        </article>
+
+        <article class="project">
+          <h3>Purr Factory</h3>
+          <p data-i18n="purr_what">A browser game where you pet a cat and get purrs. You spend the purrs on upgrades that make each click worth more or pet the cat for you.</p>
+          <p data-i18n="purr_how">It's plain JavaScript. The score, prices and timers are all in one object, and one function updates the page from it. Each time you buy a click upgrade, its price goes up by 50 to 70%.</p>
+
+          <table class="shop">
+            <caption data-i18n="shop_caption">Starting prices in the upgrade shop</caption>
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="shop_upgrade">Upgrade</th>
+                <th scope="col" data-i18n="shop_effect">What it does</th>
+                <th scope="col" data-i18n="shop_price">Price in purrs</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Ear Scratch</th><td data-i18n="shop_1">+1 purr per click</td><td>10</td></tr>
+              <tr><th scope="row">Chin Rub</th><td data-i18n="shop_2">+3 purrs per click</td><td>50</td></tr>
+              <tr><th scope="row">Robo-Petter Mk I</th><td data-i18n="shop_3">Pets every 2 seconds</td><td>120</td></tr>
+              <tr><th scope="row">Belly Rub</th><td data-i18n="shop_4">+8 purrs per click</td><td>180</td></tr>
+              <tr><th scope="row">Robo-Petter Mk II</th><td data-i18n="shop_5">Pets every 0.75 seconds</td><td>400</td></tr>
+              <tr><th scope="row">Full-Body Massage</th><td data-i18n="shop_6">+25 purrs per click</td><td>600</td></tr>
+            </tbody>
+          </table>
+
+          <p class="links">
+            <a href="https://elizabethcanta.github.io/PurrFactory" data-i18n="purr_play">Play Purr Factory</a>
+            <a href="https://github.com/elizabethcanta/PurrFactory" data-i18n="purr_code">Purr Factory code</a>
+          </p>
+        </article>
+
+        <article class="project">
+          <h3 data-i18n="site_title">This website</h3>
+          <p data-i18n="site_what">This page is in English and Spanish, and it remembers which one you picked. I used HTML, CSS and JavaScript with no framework, and it's hosted on GitHub Pages.</p>
+          <p class="links">
+            <a href="https://github.com/elizabethcanta/elizabethcanta.github.io" data-i18n="site_code">Website code</a>
+          </p>
+        </article>
+
+        <!-- To add a project: copy this block out of the comment, then add
+             course_what in English and Spanish to js/app.js.
+
+        <article class="project">
+          <h3>Project name</h3>
+          <p data-i18n="course_what">What it does, and which part you built.</p>
+          <p class="links"><a href="https://github.com/elizabethcanta/REPO">Project name code</a></p>
+        </article>
+        -->
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h2 data-i18n="about_title">About</h2>
+
+      <div class="section-body">
+        <p class="lead" data-i18n="about_lead">I like building small projects that feel polished and useful.</p>
+        <p data-i18n="about_body">I'm in the computer science co-op program at McMaster University in Hamilton, Ontario, and I'll graduate in 2030. I'm most interested in web development and systems.</p>
+
+        <dl class="facts">
+          <div>
+            <dt data-i18n="fact_code">Programming</dt>
+            <dd>Python, C, Java, JavaScript, HTML, CSS</dd>
+          </div>
+          <div>
+            <dt data-i18n="fact_tools">Tools</dt>
+            <dd>Git, GitHub, LaTeX</dd>
+          </div>
+          <div>
+            <dt data-i18n="fact_courses">Courses</dt>
+            <dd data-i18n="fact_courses_list">Data structures and algorithms, software development, computer architecture, programming in C, Python, functional programming in Haskell, web development, discrete mathematics</dd>
+          </div>
+          <div>
+            <dt data-i18n="fact_languages">Languages</dt>
+            <dd data-i18n="fact_languages_list">Spanish (native), English, Japanese (basic), Italian (beginner)</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact" id="contact">
+    <h2 data-i18n="contact_title">Contact</h2>
+    <div class="section-body">
+      <p data-i18n="contact_body">I'm looking for a four-month co-op starting in May 2027. You can write to me in English or Spanish.</p>
+      <p class="email">ecanta290@gmail.com</p>
+      <p class="links">
+        <button type="button" data-copy-email="contactStatus" data-i18n="copy_email">Copy email address</button>
+        <a href="resume/resume_en.pdf" download="Elizabeth_Canta_Resume.pdf" data-resume data-i18n="resume">Download resume</a>
+        <a href="https://www.linkedin.com/in/elizabeth-canta-ortega">LinkedIn</a>
+        <a href="https://github.com/elizabethcanta">GitHub</a>
+      </p>
+      <p class="copy-status" id="contactStatus" role="status"></p>
+    </div>
+  </footer>
 </body>
 </html>

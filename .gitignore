@@ -1,0 +1,14 @@
+.DS_Store
+.idea/
+
+# Your phone number, and resumes built on your computer that show it
+resume/private.tex
+resume/resume_*.pdf
+
+# Files LaTeX makes while building
+resume/*.aux
+resume/*.log
+resume/*.out
+resume/*.fls
+resume/*.fdb_latexmk
+resume/*.synctex.gz

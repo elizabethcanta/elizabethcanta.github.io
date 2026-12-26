@@ -1,195 +1,183 @@
-const i18n = {
+// All the text on the page, in both languages.
+// Each key matches a data-i18n="key" attribute in index.html.
+const text = {
   en: {
-    home_title: "Hello.",
-    home_intro: "I am Elizabeth.",
-    home_blurb:
-        "I’m a Computer Science student building projects in Python, C, web development, and more. This site is my little hub for what I’m learning and building.",
-    nav_label: "Navigation",
-    nav_home: "Home",
-    nav_about: "About me",
+    page_title: "Elizabeth Canta Ortega, computer science student",
+    skip: "Skip to content",
+    nav_label: "Main",
     nav_projects: "Projects",
-    nav_resume: "Resume (PDF)",
-    socials_label: "Socials",
-    about_title: "About me",
-    about_role: "Computer Science student",
-    about_body:
-        "I’m a Computer Science student who loves building small projects that feel polished and useful. Right now I’m focused on strengthening my C fundamentals, building web apps, and getting comfortable with debugging and writing clean code.",
+    nav_about: "About",
+    nav_contact: "Contact",
+    language_name: "English",
+    hello: "Hello.",
+    name: "I am Elizabeth.",
+    intro: "I'm a second-year computer science student at McMaster, looking for a software co-op for summer 2027.",
+
     projects_title: "Projects",
-    projects_body:
-        "Projects I'm working on or have completed. Click for details and links to code! (More coming soon...)",
+    movie_title: "Movie Recommendation System",
+    movie_what: "A command-line Java program that recommends movies based on what people with similar taste rated highly. It uses 415 ratings from 21 users. I made it with two classmates for a software development course in November and December 2026.",
+    movie_mine: "I built the menu and the start-up code. I also added the count next to each recommendation that shows how many similar users rated the movie 4 or 5, and fixed a bug where a rating changed in the app even when saving it failed.",
+    movie_team: "I looked after the team's GitHub repository too: I reviewed and merged pull requests, and wrote the README and testing log. My teammates wrote the recommendation engine and the code that reads the data files.",
+    purr_what: "A browser game where you pet a cat and get purrs. You spend the purrs on upgrades that make each click worth more or pet the cat for you.",
+    purr_how: "It's plain JavaScript. The score, prices and timers are all in one object, and one function updates the page from it. Each time you buy a click upgrade, its price goes up by 50 to 70%.",
+    purr_play: "Play Purr Factory",
+    purr_code: "Purr Factory code",
+    shop_caption: "Starting prices in the upgrade shop",
+    shop_upgrade: "Upgrade",
+    shop_effect: "What it does",
+    shop_price: "Price in purrs",
+    shop_1: "+1 purr per click",
+    shop_2: "+3 purrs per click",
+    shop_3: "Pets every 2 seconds",
+    shop_4: "+8 purrs per click",
+    shop_5: "Pets every 0.75 seconds",
+    shop_6: "+25 purrs per click",
+    site_title: "This website",
+    site_what: "This page is in English and Spanish, and it remembers which one you picked. I used HTML, CSS and JavaScript with no framework, and it's hosted on GitHub Pages.",
+    site_code: "Website code",
 
-    // project-specific
-    project_portfolio_title: "Portfolio",
-    project_portfolio_desc:
-        "This portfolio website you’re looking at! Built with HTML/CSS/JS, featuring a custom responsive design and language toggle.",
-    project_cat_title: "Cat Petting Incremental Game",
-    project_cat_desc:
-        "A fun little web game where you earn points by petting a virtual cat. Built with JS, featuring cute animations and a simple upgrade system.",
-    link_github: "GitHub",
-    link_live_demo: "Live Demo"
-    ,
-    link_linkedin: "LinkedIn",
-    fact_location: "📍 Hamilton, ON, Canada",
-    fact_school: "🎓 McMaster University",
-    fact_skills: "💻 C • Java • Python • JavaScript",
-    fact_interests: "✨ Interests: Web Dev, Systems",
-    about_looking_title: "What I’m looking for",
-    about_looking_li1: "Co-op / internship opportunities",
-    about_looking_li2: "Projects where I can ship features and learn fast",
-    about_looking_li3: "Teams that value mentorship + good engineering habits",
-    about_current_title: "Currently working on",
-    about_current_li1: "Portfolio website + project writeups",
-    about_current_li2: "C programming",
-    about_current_li3: "Small web projects to practice HTML/CSS/JS"
+    about_title: "About",
+    about_lead: "I like building small projects that feel polished and useful.",
+    about_body: "I'm in the computer science co-op program at McMaster University in Hamilton, Ontario, and I'll graduate in 2030. I'm most interested in web development and systems.",
+    fact_code: "Programming",
+    fact_tools: "Tools",
+    fact_courses: "Courses",
+    fact_courses_list: "Data structures and algorithms, software development, computer architecture, programming in C, Python, functional programming in Haskell, web development, discrete mathematics",
+    fact_languages: "Languages",
+    fact_languages_list: "Spanish (native), English, Japanese (basic), Italian (beginner)",
+
+    contact_title: "Contact",
+    contact_body: "I'm looking for a four-month co-op starting in May 2027. You can write to me in English or Spanish.",
+    resume: "Download resume",
+    copy_email: "Copy email address",
+    copied: "Email copied.",
+    copy_failed: "Your browser blocked the copy. My email is ecanta290@gmail.com."
   },
-  es: {
-    home_title: "Hola.",
-    home_intro: "Soy Elizabeth.",
-    home_blurb:
-        "Soy estudiante de Ciencias de la Computación y estoy creando proyectos en C, desarrollo web y más. Este sitio es mi espacio para mostrar lo que estoy aprendiendo y construyendo.",
-    nav_label: "Navegación",
-    nav_home: "Inicio",
-    nav_about: "Sobre mí",
-    nav_projects: "Proyectos",
-    nav_resume: "Currículum (PDF)",
-    socials_label: "Redes",
-    about_title: "Sobre mí",
-    about_role: "Estudiante de Ciencias de la Computación",
-    about_body:
-        "Soy estudiante de Ciencias de la Computación que disfruta crear pequeños proyectos pulidos y útiles. En este momento me estoy enfocando en fortalecer mis fundamentos en C, construir aplicaciones web y sentirme cómoda con la depuración y la escritura de código limpio.",
-    projects_title: "Proyectos",
-    projects_body:
-        "Proyectos en los que estoy trabajando o que he completado. ¡Haz clic para obtener detalles y enlaces al código! (Más proyectos próximamente...)",
 
-    // project-specific
-    project_portfolio_title: "Portafolio",
-    project_portfolio_desc:
-        "¡Este sitio que estás viendo! Construido con HTML/CSS/JS, con un diseño responsivo personalizado y un conmutador de idioma.",
-    project_cat_title: "Juego incremental de acariciar gatos",
-    project_cat_desc:
-        "Un pequeño juego web donde ganas puntos acariciando a un gato virtual. Construido con JS, con animaciones y un sistema simple de mejoras.",
-    link_github: "GitHub",
-    link_live_demo: "Ver demo"
-    ,
-    link_linkedin: "LinkedIn",
-    fact_location: "📍 Hamilton, ON, Canadá",
-    fact_school: "🎓 Universidad McMaster",
-    fact_skills: "💻 C • Java • Python • JavaScript",
-    fact_interests: "✨ Intereses: Desarrollo web, Sistemas",
-    about_looking_title: "Qué estoy buscando",
-    about_looking_li1: "Oportunidades de co-op / prácticas",
-    about_looking_li2: "Proyectos donde pueda implementar funciones y aprender rápido",
-    about_looking_li3: "Equipos que valoren la mentoría y buenas prácticas de ingeniería",
-    about_current_title: "Actualmente trabajando en",
-    about_current_li1: "Sitio del portafolio + descripciones de proyectos",
-    about_current_li2: "Programación en C",
-    about_current_li3: "Pequeños proyectos web para practicar HTML/CSS/JS"
+  es: {
+    page_title: "Elizabeth Canta Ortega, estudiante de Ciencias de la Computación",
+    skip: "Ir al contenido",
+    nav_label: "Principal",
+    nav_projects: "Proyectos",
+    nav_about: "Sobre mí",
+    nav_contact: "Contacto",
+    language_name: "Español",
+    hello: "Hola.",
+    name: "Soy Elizabeth.",
+    intro: "Estudio segundo año de Ciencias de la Computación en McMaster y busco un co-op de software para el verano de 2027.",
+
+    projects_title: "Proyectos",
+    movie_title: "Sistema de recomendación de películas",
+    movie_what: "Un programa de consola en Java que recomienda películas según lo que calificaron alto personas con gustos parecidos. Usa 415 calificaciones de 21 usuarios. Lo hice con dos compañeros para un curso de desarrollo de software, entre noviembre y diciembre de 2026.",
+    movie_mine: "Yo hice el menú y el código de inicio. También agregué a cada recomendación cuántos usuarios similares le dieron 4 o 5 a la película, y corregí un error por el que una calificación cambiaba en la app aunque fallara al guardarse.",
+    movie_team: "Además me encargué del repositorio de GitHub del equipo: revisé e integré los pull requests, y escribí el README y el registro de pruebas. Mis compañeros escribieron el motor de recomendaciones y el código que lee los archivos de datos.",
+    purr_what: "Un juego de navegador en el que acaricias a un gato y ganas ronroneos. Los gastas en mejoras que hacen que cada clic valga más o que acarician al gato por ti.",
+    purr_how: "Está hecho en JavaScript puro. El puntaje, los precios y los temporizadores están en un solo objeto, y una función actualiza la página con esos datos. Cada vez que compras una mejora de clic, su precio sube entre 50 y 70 %.",
+    purr_play: "Jugar Purr Factory",
+    purr_code: "Código de Purr Factory",
+    shop_caption: "Precios iniciales de la tienda de mejoras",
+    shop_upgrade: "Mejora",
+    shop_effect: "Qué hace",
+    shop_price: "Precio en ronroneos",
+    shop_1: "+1 ronroneo por clic",
+    shop_2: "+3 ronroneos por clic",
+    shop_3: "Acaricia cada 2 segundos",
+    shop_4: "+8 ronroneos por clic",
+    shop_5: "Acaricia cada 0.75 segundos",
+    shop_6: "+25 ronroneos por clic",
+    site_title: "Este sitio web",
+    site_what: "Esta página está en inglés y español, y recuerda cuál elegiste. Usé HTML, CSS y JavaScript sin frameworks, y está publicada en GitHub Pages.",
+    site_code: "Código del sitio",
+
+    about_title: "Sobre mí",
+    about_lead: "Me gusta hacer proyectos pequeños que se sientan pulidos y útiles.",
+    about_body: "Estudio Ciencias de la Computación con co-op en la Universidad McMaster, en Hamilton, Ontario, y me gradúo en 2030. Lo que más me interesa es el desarrollo web y los sistemas.",
+    fact_code: "Programación",
+    fact_tools: "Herramientas",
+    fact_courses: "Cursos",
+    fact_courses_list: "Estructuras de datos y algoritmos, desarrollo de software, arquitectura de computadoras, programación en C, Python, programación funcional en Haskell, desarrollo web, matemática discreta",
+    fact_languages: "Idiomas",
+    fact_languages_list: "Español (nativo), inglés, japonés (básico), italiano (principiante)",
+
+    contact_title: "Contacto",
+    contact_body: "Busco un co-op de cuatro meses a partir de mayo de 2027. Puedes escribirme en español o en inglés.",
+    resume: "Descargar CV",
+    copy_email: "Copiar correo",
+    copied: "Correo copiado.",
+    copy_failed: "Tu navegador bloqueó la copia. Mi correo es ecanta290@gmail.com."
   }
 };
 
-function getLang() {
-  return localStorage.getItem("lang") || "en";
-}
+const EMAIL = "ecanta290@gmail.com";
+const langButton = document.querySelector(".lang-button");
+let current = "en";
 
-function setLang(lang) {
-  localStorage.setItem("lang", lang);
-  applyLang(lang);
-}
+// The file to download in each language, and the name it is saved under.
+const resumes = {
+  en: { file: "resume/resume_en.pdf", saveAs: "Elizabeth_Canta_Resume.pdf" },
+  es: { file: "resume/resume_es.pdf", saveAs: "Elizabeth_Canta_CV.pdf" }
+};
 
-function applyLang(lang) {
-  const dict = i18n[lang] || i18n.en;
-
-  // update all elements with data-i18n="key"
-  document.querySelectorAll("[data-i18n]").forEach(el => {
-    const key = el.getAttribute("data-i18n");
-    if (dict[key]) el.textContent = dict[key];
-  });
-
-  // update language button text
-  const langBtn = document.getElementById("langBtn");
-  if (langBtn) langBtn.textContent = (lang === "en") ? "EN" : "ES";
-
-  // update document language attribute for accessibility
+// localStorage can be blocked in private windows, so failures are ignored.
+function loadLanguage() {
   try {
-    document.documentElement.lang = lang;
-  } catch (e) {
-    // ignore if not available in the environment
+    return localStorage.getItem("lang") === "es" ? "es" : "en";
+  } catch (error) {
+    return "en";
   }
+}
 
-  // update resume links to match selected language
-  const resumeHref = (lang === 'es') ? 'resume/español_resume.pdf' : 'resume/english_resume.pdf';
-  document.querySelectorAll('.resume-btn, a[href^="resume/"]').forEach(a => {
-    a.setAttribute('href', resumeHref);
+function saveLanguage(lang) {
+  try {
+    localStorage.setItem("lang", lang);
+  } catch (error) { /* the page still works, it just won't remember */ }
+}
+
+function showLanguage(lang) {
+  const other = lang === "en" ? "es" : "en";
+  current = lang;
+  document.documentElement.lang = lang;
+  document.title = text[lang].page_title;
+
+  document.querySelectorAll("[data-i18n]").forEach((element) => {
+    element.textContent = text[lang][element.dataset.i18n];
   });
-}
-
-function setActiveNav() {
-  const path = window.location.pathname.split("/").pop() || "index.html";
-  document.querySelectorAll('.navlink').forEach(a => a.removeAttribute('aria-current'));
-  document.querySelectorAll(".navlink").forEach(a => {
-    const href = a.getAttribute("href");
-    if (href === path) a.setAttribute("aria-current", "page");
+  document.querySelectorAll("[data-i18n-label]").forEach((element) => {
+    element.setAttribute("aria-label", text[lang][element.dataset.i18nLabel]);
   });
-}
-
-async function copyEmailAddress(email) {
-  if (navigator.clipboard && window.isSecureContext) {
-    await navigator.clipboard.writeText(email);
-    return;
-  }
-
-  const tempInput = document.createElement("input");
-  tempInput.value = email;
-  tempInput.setAttribute("readonly", "");
-  tempInput.style.position = "absolute";
-  tempInput.style.left = "-9999px";
-  document.body.appendChild(tempInput);
-  tempInput.select();
-  document.execCommand("copy");
-  document.body.removeChild(tempInput);
-}
-
-function showCopyStatus(message) {
-  const status = document.getElementById("emailCopyStatus");
-  if (!status) return;
-
-  status.textContent = message;
-  status.classList.add("is-visible");
-
-  window.clearTimeout(showCopyStatus.hideTimer);
-  showCopyStatus.hideTimer = window.setTimeout(() => {
-    status.classList.remove("is-visible");
+  document.querySelectorAll("[data-resume]").forEach((link) => {
+    link.href = resumes[lang].file;
+    link.download = resumes[lang].saveAs;
+  });
+  document.querySelectorAll(".copy-status").forEach((status) => {
     status.textContent = "";
-  }, 2500);
+  });
+
+  // The button shows the language you can switch to.
+  langButton.textContent = text[other].language_name;
+  langButton.lang = other;
 }
 
-document.addEventListener("DOMContentLoaded", () => {
-  setActiveNav();
-
-  const lang = getLang();
-  applyLang(lang);
-
-  const btn = document.getElementById("langToggle");
-  if (btn) {
-    btn.addEventListener("click", () => {
-      const current = getLang();
-      setLang(current === "en" ? "es" : "en");
-    });
-  }
-
-  const emailLink = document.querySelector('.social-circle[href^="mailto:"]');
-  if (emailLink) {
-    emailLink.addEventListener("click", async (event) => {
-      event.preventDefault();
-
-      const email = emailLink.getAttribute("href").replace("mailto:", "");
-
-      try {
-        await copyEmailAddress(email);
-        showCopyStatus("Email copied to clipboard.");
-      } catch (error) {
-        showCopyStatus("Could not copy the email address.");
-      }
-    });
-  }
+langButton.addEventListener("click", () => {
+  showLanguage(current === "en" ? "es" : "en");
+  saveLanguage(current);
 });
+
+// Each copy button names the element where its message should appear.
+document.querySelectorAll("[data-copy-email]").forEach((button) => {
+  const status = document.getElementById(button.dataset.copyEmail);
+  let timer;
+
+  button.addEventListener("click", async () => {
+    clearTimeout(timer);
+    try {
+      await navigator.clipboard.writeText(EMAIL);
+      status.textContent = text[current].copied;
+      timer = setTimeout(() => { status.textContent = ""; }, 3000);
+    } catch (error) {
+      status.textContent = text[current].copy_failed;
+    }
+  });
+});
+
+showLanguage(loadLanguage());
